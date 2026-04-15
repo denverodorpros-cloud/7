@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denver Odor Pros | Odor Removal Denver</title>
+  <meta name="description" content="Professional odor removal in Denver, Colorado. Chemical-free ozone treatment for smoke, pet, mold, cooking, and vehicle odors." />
+  <style>
+    :root {
+      --green:#15803d; --green-dark:#14532d; --green-soft:#f0fdf4; --black:#111111;
+      --muted:#5f6368; --line:#e5e7eb; --shadow:0 18px 45px rgba(0,0,0,.08); --radius:24px;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--black); background:#fff; line-height:1.6; }
+    img { max-width:100%; display:block; }
+    a { text-decoration:none; color:inherit; }
+    .container { width:min(1180px,92%); margin:0 auto; }
+    header { position:sticky; top:0; z-index:1000; background:rgba(255,255,255,.96); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+    .nav { min-height:74px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { font-size:1.2rem; font-weight:800; letter-spacing:-.02em; }
+    .nav-links { display:flex; align-items:center; gap:20px; flex-wrap:wrap; }
+    .nav-links a { font-weight:700; color:#222; }
+    .nav-links a:hover { color:var(--green); }
+    .btn { display:inline-block; padding:14px 22px; border-radius:16px; font-weight:700; transition:.25s ease; border:none; cursor:pointer; font-size:16px; }
+    .btn-primary { background:var(--green); color:#fff; }
+    .btn-primary:hover { background:var(--green-dark); }
+    .btn-outline { border:2px solid var(--black); color:var(--black); background:transparent; }
+    .btn-outline:hover { background:var(--black); color:#fff; }
+    .btn-light { background:#fff; color:var(--black); }
+    .hero { padding:84px 0 64px; background:linear-gradient(135deg,var(--green-soft),#fff 58%,#fff); }
+    .hero-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { display:inline-flex; padding:8px 12px; border-radius:999px; border:1px solid #bbf7d0; background:#dcfce7; color:#166534; font-size:.9rem; font-weight:700; margin-bottom:16px; }
+    h1 { font-size:clamp(2.4rem,5vw,4.8rem); line-height:1.06; margin:0 0 16px; letter-spacing:-.03em; }
+    h2 { font-size:clamp(2rem,3vw,3.1rem); line-height:1.12; margin:0 0 14px; letter-spacing:-.02em; }
+    h3 { font-size:1.3rem; line-height:1.25; margin:0 0 10px; }
+    .lead { font-size:1.08rem; color:var(--muted); max-width:760px; }
+    .cta-row { display:flex; gap:14px; flex-wrap:wrap; margin-top:28px; }
+    .hero-card { min-height:520px; border-radius:32px; overflow:hidden; border:1px solid var(--line); box-shadow:var(--shadow);
+      background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.12)),url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      display:flex; align-items:flex-end; padding:28px; color:#fff; }
+    .panel-list { display:grid; gap:10px; margin-top:18px; }
+    .panel-list div { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:13px 14px; }
+    .badges { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:28px; }
+    .badge { border:1px solid var(--line); border-radius:20px; padding:18px; background:#fff; box-shadow:0 10px 24px rgba(0,0,0,.04); }
+    .badge strong { display:block; margin-bottom:5px; }
+    .badge span { color:var(--muted); font-size:.95rem; }
+    section { padding:76px 0; }
+    .section-head { max-width:820px; margin-bottom:34px; }
+    .section-head.center { text-align:center; margin-left:auto; margin-right:auto; }
+    .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+    .card { overflow:hidden; border:1px solid var(--line); border-radius:var(--radius); background:#fff; box-shadow:0 12px 28px rgba(0,0,0,.05); }
+    .card img { height:220px; width:100%; object-fit:cover; }
+    .card-body { padding:22px; }
+    .muted { color:var(--muted); }
+    .trust { padding:26px 0; background:var(--green-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .trust-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .trust-box { background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px; font-weight:700; }
+    .dark { background:#111; color:#fff; }
+    .dark .muted { color:rgba(255,255,255,.8); }
+    .dark-card { border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.05); border-radius:22px; padding:22px; }
+    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .step, .contact-box { border:1px solid var(--line); border-radius:26px; padding:26px; background:#fff; box-shadow:0 10px 24px rgba(0,0,0,.04); }
+    .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .pill { padding:10px 14px; border-radius:999px; border:1px solid var(--line); background:#fff; font-weight:600; color:#333; }
+    .testimonials { background:var(--green-soft); }
+    .cta-band { border-radius:32px; padding:34px; background:linear-gradient(135deg,var(--green) 0%, #111 100%); color:#fff; box-shadow:var(--shadow); }
+    .contact-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:28px; }
+    .contact-image { height:240px; border-radius:24px 24px 0 0; overflow:hidden; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    label { display:block; margin-bottom:8px; font-size:14px; font-weight:700; }
+    input, textarea { width:100%; border:1px solid rgba(0,0,0,.1); border-radius:16px; padding:14px 16px; font-size:16px; font-family:inherit; outline:none; }
+    input:focus, textarea:focus { border-color:var(--green); }
+    .status-success { color:#15803d; font-weight:700; font-size:14px; }
+    .status-error { color:#dc2626; font-weight:700; font-size:14px; }
+    footer { padding:34px 0; border-top:1px solid var(--line); background:#fff; }
+    .footer-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; }
+    .small { font-size:.95rem; color:var(--muted); }
+    .mobile-call { display:none; position:fixed; right:16px; bottom:16px; z-index:999; }
+    @media (max-width:980px) {
+      .hero-grid,.grid-3,.grid-2,.steps,.contact-grid,.trust-grid,.footer-grid,.form-grid { grid-template-columns:1fr; }
+      .badges { grid-template-columns:1fr; }
+      .hero-card { min-height:400px; }
+    }
+    @media (max-width:760px) {
+      .nav { padding:12px 0; align-items:flex-start; flex-direction:column; }
+      .nav-links { width:100%; gap:14px; }
+      .btn { width:100%; text-align:center; }
+      .nav-links .btn-primary { width:auto; }
+      .mobile-call { display:block; }
+      section { padding:60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">Denver Odor Pros</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="tel:+13038822989">(303) 882-2989</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Serving Denver and surrounding areas</div>
+          <h1>Professional Odor Removal in Denver</h1>
+          <p class="lead">Smoke, pet, mold, cooking, and vehicle odor elimination. We remove odors at the source with professional, chemical-free ozone treatment.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estimate">Get Free Estimate</a>
+            <a class="btn btn-outline" href="tel:+13038822989">Call Now</a>
+          </div>
+          <div class="badges">
+            <div class="badge"><strong>Chemical-free</strong><span>Professional ozone treatment</span></div>
+            <div class="badge"><strong>Fast scheduling</strong><span>Often within 24–48 hours</span></div>
+            <div class="badge"><strong>Results-focused</strong><span>No odor masking</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div>
+            <div class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.18)">Why people call us</div>
+            <h2>Bad odors can cost you buyers, tenants, and time.</h2>
+            <p>We help homeowners, landlords, property managers, Airbnb hosts, and real estate agents get spaces ready faster.</p>
+            <div class="panel-list">
+              <div>Smoke odor removal Denver</div>
+              <div>Pet odor removal Denver</div>
+              <div>Ozone treatment Denver</div>
+              <div>Vehicle odor elimination</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-grid">
+        <div class="trust-box">We eliminate odors at the source</div>
+        <div class="trust-box">100% chemical-free treatment</div>
+        <div class="trust-box">Fast turnaround and scheduling</div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Services overview</div>
+          <h2>Odor removal services for homes, vehicles, and commercial spaces</h2>
+          <p class="lead">We help remove the odors that matter most: smoke, pet urine, mold, cooking smells, stale air, and vehicle odors.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Residential odor removal"><div class="card-body"><h3>Residential Odor Removal</h3><p class="muted">Homes, apartments, condos, basements, garages, and rental units.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80" alt="Vehicle odor removal"><div class="card-body"><h3>Vehicle Odor Removal</h3><p class="muted">Cars, SUVs, trucks, and work vehicles with smoke, pet, mildew, and food odors.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80" alt="Commercial odor removal"><div class="card-body"><h3>Commercial Odor Removal</h3><p class="muted">Offices, retail spaces, Airbnb units, apartment turnovers, and business spaces.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1200&q=80" alt="Pet odor removal"><div class="card-body"><h3>Pet Odor Removal</h3><p class="muted">Target stubborn pet urine and pet-related odors at the source.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80" alt="Smoke odor removal"><div class="card-body"><h3>Smoke Odor Removal</h3><p class="muted">Remove cigarette, cigar, and stubborn smoke smells from interiors.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" alt="Ozone treatment"><div class="card-body"><h3>Ozone Treatment</h3><p class="muted">100% chemical-free ozone odor removal designed to break down odor molecules.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark">
+      <div class="container grid-2">
+        <div>
+          <div class="section-head">
+            <div class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12);color:#fff">Real estate focused</div>
+            <h2>Help homes sell faster and rent faster</h2>
+            <p class="muted">Lingering odors can instantly turn off buyers and tenants. We help remove smoke, pet, mold, cooking, and stale odors so the property feels cleaner, fresher, and ready to show.</p>
+          </div>
+        </div>
+        <div style="display:grid;gap:14px">
+          <div class="dark-card">Great for listing prep and open houses</div>
+          <div class="dark-card">Useful for apartment turnovers and rental readiness</div>
+          <div class="dark-card">Trusted by property managers, landlords, and agents</div>
+          <div class="dark-card">Fast response when odors are delaying move-in or showings</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">How it works</div>
+          <h2>A simple odor removal process</h2>
+          <p class="lead">Our ozone treatment is designed to target odor at the source in a way that is clear, effective, and easy to understand.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>1. Quick estimate</h3><p class="muted">Call or message us with the type of odor, property size, and location. We schedule fast, often within 24–48 hours.</p></div>
+          <div class="step"><h3>2. Ozone treatment</h3><p class="muted">We prepare the space and run professional ozone equipment to break down odor molecules instead of covering them up.</p></div>
+          <div class="step"><h3>3. Fresh, ready space</h3><p class="muted">After treatment and ventilation, your property is left smelling clean and fresh, helping it show better and feel more move-in ready.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">About Denver Odor Pros</div>
+          <h2>We don’t mask odors — we eliminate them</h2>
+          <p class="lead">Denver Odor Pros provides professional ozone odor removal services for homes, apartments, vehicles, and commercial properties across Denver and surrounding areas within 100 miles.</p>
+        </div>
+        <div class="pills">
+          <span class="pill">Denver</span><span class="pill">Aurora</span><span class="pill">Lakewood</span><span class="pill">Littleton</span><span class="pill">Centennial</span><span class="pill">Englewood</span><span class="pill">Highlands Ranch</span><span class="pill">Parker</span><span class="pill">Castle Rock</span><span class="pill">Boulder</span><span class="pill">Longmont</span><span class="pill">Fort Collins</span><span class="pill">Colorado Springs</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-head center">
+          <div class="eyebrow">Testimonials</div>
+          <h2>Trusted by property owners and local clients</h2>
+          <p class="lead" style="margin:0 auto">Simple, professional service with clear communication and results that help spaces feel clean again.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card"><div class="card-body"><h3>Property Owner in Denver</h3><p class="muted">They removed a strong odor from our property fast. The home smelled fresh again, and we felt confident listing it right away.</p></div></div>
+          <div class="card"><div class="card-body"><h3>Real Estate Client</h3><p class="muted">Professional, responsive, and easy to work with. The odor was gone and the treatment helped us get the house ready for showings.</p></div></div>
+          <div class="card"><div class="card-body"><h3>Vehicle Owner</h3><p class="muted">The smoke smell in my car was stubborn, but Denver Odor Pros took care of it. Huge difference after one treatment.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimate" style="background:#f0fdf4">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-head">
+            <div class="eyebrow">Free estimate</div>
+            <h2>Request a free odor removal estimate</h2>
+            <p class="lead">This HTML version is ready for a real form submission setup. Connect your Formspree form once, and estimate requests will go straight to your inbox.</p>
+          </div>
+          <div class="muted">
+            <p>Great for homeowners, landlords, property managers, real estate agents, and Airbnb hosts who need a quick quote.</p>
+            <p>Set the receiving address in Formspree to <strong>denverodorpros@gmail.com</strong>.</p>
+            <p><strong>Current endpoint placeholder:</strong> https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID</p>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <form id="estimateForm">
+            <input type="hidden" name="_subject" value="New Free Estimate Request - Denver Odor Pros" />
+            <div>
+              <label for="fullName">Full name</label>
+              <input id="fullName" name="fullName" type="text" required placeholder="Your full name" />
+            </div>
+            <div class="form-grid" style="margin-top:18px">
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required placeholder="you@example.com" />
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" required placeholder="(303) 555-1234" />
+              </div>
+            </div>
+            <div style="margin-top:18px">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required rows="6" placeholder="Tell us about the odor, property type, size, and location"></textarea>
+            </div>
+            <div style="margin-top:18px">
+              <button class="btn btn-primary" type="submit" id="submitBtn">Submit Free Estimate Request</button>
+            </div>
+            <p id="formSuccess" class="status-success" style="display:none;margin-top:14px">Thanks. Your estimate request was sent successfully.</p>
+            <p id="formError" class="status-error" style="display:none;margin-top:14px"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-box">
+          <div class="eyebrow">Contact</div>
+          <h2>Get a free estimate</h2>
+          <p class="lead">Tell us what type of odor you are dealing with, where the property is located, and whether it is a home, vehicle, or commercial space.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:+13038822989">Call (303) 882-2989</a>
+          </div>
+        </div>
+        <div class="contact-box" style="padding:0;overflow:hidden;background:#f0fdf4">
+          <div class="contact-image">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" alt="Contact Denver Odor Pros" style="width:100%;height:100%;object-fit:cover" />
+          </div>
+          <div style="padding:28px">
+            <h3>Why contact us now</h3>
+            <p class="muted">Bad odors can delay showings, create bad first impressions, and make it harder to rent or sell a property.</p>
+            <p class="muted" style="margin-top:12px">We focus on fast scheduling, clear communication, and professional odor elimination using ozone treatment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">Denver Odor Pros</div>
+        <p class="small" style="margin-top:10px">Professional ozone odor removal services for homes, apartments, vehicles, and commercial properties in Denver, Colorado.</p>
+      </div>
+      <div>
+        <div style="font-weight:700;margin-bottom:10px">Pages</div>
+        <div class="small" style="display:grid;gap:8px">
+          <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:700;margin-bottom:10px">Contact</div>
+        <div class="small" style="display:grid;gap:8px">
+          <a href="tel:+13038822989">(303) 882-2989</a><div>Denver, Colorado</div><div>Serving Denver + surrounding areas within 100 miles</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-primary mobile-call" href="tel:+13038822989">Call Now</a>
+
+  <script>
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID";
+    const form = document.getElementById("estimateForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const successEl = document.getElementById("formSuccess");
+    const errorEl = document.getElementById("formError");
+
+    form.addEventListener("submit", async function(event) {
+      event.preventDefault();
+      successEl.style.display = "none";
+      errorEl.style.display = "none";
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+      const formData = new FormData(form);
+
+      try {
+        const response = await fetch(FORMSPREE_ENDPOINT, {
+          method: "POST",
+          body: formData,
+          headers: { "Accept": "application/json" }
+        });
+
+        let data = {};
+        try { data = await response.json(); } catch (e) {}
+
+        if (response.ok) {
+          form.reset();
+          successEl.style.display = "block";
+        } else {
+          errorEl.textContent = (data && data.errors && data.errors[0] && data.errors[0].message) || "Form submission failed. Replace the Formspree endpoint with your real form ID.";
+          errorEl.style.display = "block";
+        }
+      } catch (error) {
+        errorEl.textContent = "Network error. Please try again.";
+        errorEl.style.display = "block";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Submit Free Estimate Request";
+      }
+    });
+  </script>
+</body>
+</html>
